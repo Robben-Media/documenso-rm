@@ -14,7 +14,7 @@ permissions:
 jobs:
   retry_backoff_test:
     name: Retry-backoff regression test
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: ./.github/actions/node-install
